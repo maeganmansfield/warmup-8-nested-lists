@@ -1,0 +1,25 @@
+body{margin: 0px;
+}
+.meal-name{margin: 0px;
+
+}
+
+.site-id{padding:20px;
+    margin: 0px;
+}
+
+.meal{margin-bottom: 20px;}
+
+.Specials{background-color: blanchedalmond;
+padding: 20px;
+margin-top: 20px;
+margin-bottom: 50px;
+border:6px solid black;
+border-width: 6px;
+border-style: solid;
+border-color: black;
+border-left: none;
+border-right: none;
+}
+
+.meals-of-the-day{list-style-type: none;}
